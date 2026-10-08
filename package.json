@@ -5,9 +5,9 @@
   "scripts": {
     "server:build": "tsc",
     "server:build:watch": "tsc --watch",
-    "server:dev": "tsx src/server.ts",
+    "server:dev": "./node_modules/.bin/tsx src/server.ts",
     "server:inspect": "DANGEROUSLY_OMIT_AUTH=true ./node_modules/.bin/mcp-inspector -e DANGEROUSLY_OMIT_AUTH=true npm run server:dev",
-    "client:dev": "tsx src/client.ts"
+    "client:dev": "./node_modules/.bin/tsx src/client.ts"
   },
   "keywords": [],
   "author": "",
